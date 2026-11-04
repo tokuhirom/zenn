@@ -11,7 +11,17 @@ sacloud の OSS 群、毎月あちこちで活発に開発が進んでいるの�
 
 ということで、2026 年 10 月のリリースから主要なものをまとめてみました。
 
-今月は新しい CLI `skr` のリポジトリが公開され、.NET SDK (`sacloud-sdk-dotnet`) も登場しました。`terraform-provider-sakura` は VPN ルータ v3 に対応しています。`sacloud-sdk-go` v0.5.0 と `sakumock` v0.13.0 には、アップグレード時に確認しておきたい変更も入っています。
+今月は .NET SDK (`sacloud-sdk-dotnet`) が登場し、新しい CLI `skr` のリポジトリも公開されました。`terraform-provider-sakura` は VPN ルータ v3 に対応しています。`sacloud-sdk-go` v0.5.0 と `sakumock` v0.13.0 には、アップグレード時に確認しておきたい変更も入っています。
+
+## sacloud-sdk-dotnet
+
+2026 年 10 月 6 日に、さくらのクラウドの [.NET SDK](https://github.com/sacloud/sacloud-sdk-dotnet) のリポジトリが公開されました。.NET Standard 2.0 に対応しているので、C# 7.3 以降から使えます。
+
+サービスごとにパッケージが分かれていて、Addon、API Gateway、AppRun 共用型 / 専有型、CloudHSM、EventBus、IAM、KMS、モニタリングスイート、Networking Suite、オブジェクトストレージ、シークレットマネージャ、SimpleMQ、シンプル通知、ワークフローが対象です。今月は各パッケージのリリースが行われています。
+
+使い方は各サービスの README に書いてあるので、.NET でさくらのクラウドを触りたい方はぜひ試してみてください。
+
+https://github.com/sacloud/sacloud-sdk-dotnet
 
 ## skr (新しい CLI)
 
@@ -81,16 +91,6 @@ SDK はまだ 0.x のため、これらの更新には互換性のない変更�
 
 https://github.com/sacloud/sacloud-sdk-go/releases
 
-## sacloud-sdk-dotnet
-
-2026 年 10 月 6 日に、さくらのクラウドの [.NET SDK](https://github.com/sacloud/sacloud-sdk-dotnet) のリポジトリが公開されました。.NET Standard 2.0 に対応しているので、C# 7.3 以降から使えます。
-
-サービスごとにパッケージが分かれていて、Addon、API Gateway、AppRun 共用型 / 専有型、CloudHSM、EventBus、IAM、KMS、モニタリングスイート、Networking Suite、オブジェクトストレージ、シークレットマネージャ、SimpleMQ、シンプル通知、ワークフローが対象です。今月は各パッケージのリリースが行われています。
-
-使い方は各サービスの README に書いてあるので、.NET でさくらのクラウドを触りたい方はぜひ試してみてください。
-
-https://github.com/sacloud/sacloud-sdk-dotnet
-
 ## sakumock
 
 さくらのクラウド API を手元で再現するモックサーバー `sakumock` では、今月 [v0.12.0](https://github.com/sacloud/sakumock/releases/tag/v0.12.0) と [v0.13.0](https://github.com/sacloud/sakumock/releases/tag/v0.13.0) がリリースされました。
@@ -124,6 +124,6 @@ https://github.com/sacloud/usacloud/releases/tag/v1.22.9
 
 ## おわりに
 
-今月は新しい CLI の `skr` と .NET SDK が登場しました。`sakumock` を使っている方は、ポートの構成が変わっているので、アップグレード前に確認してみてください。
+今月は .NET SDK と新しい CLI の `skr` が登場しました。`sakumock` を使っている方は、ポートの構成が変わっているので、アップグレード前に確認してみてください。
 
 気になるものがあれば、ぜひ各リポジトリの Releases を見てみてください。sacloud OSS は GitHub で開発しているので、フィードバックや issue は歓迎です。
