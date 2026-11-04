@@ -1,5 +1,5 @@
 ---
-title: "sacloud OSS 2026年10月 ─ 新 CLI skr 登場、VPN ルータ v3 対応、.NET SDK 公開"
+title: "sacloud OSS 2026年10月 ─ .NET SDK 公開、新 CLI skr 登場、VPN ルータ v3 対応"
 emoji: "📚"
 type: "tech"
 topics: ["さくらのクラウド", "OSS", "terraform", "cli"]
