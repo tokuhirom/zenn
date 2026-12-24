@@ -241,8 +241,7 @@ published: false
 
 ## 出力手順
 
-1. `cd /Users/to-matsuno/work/zenn && npx zenn new:article` でファイルを scaffold (zenn-cli が hash の slug を生成)
-2. 生成された `articles/<slug>.md` の内容を上記 frontmatter + 本文で **完全に上書き**
+1. 記事ファイルは `npx zenn new:article` を使わずに直接作成する (月次リリース記事は `articles/sacloud-oss-YYYY-MM.md` という命名規約)。frontmatter + 本文を最初から書き込む
 3. 上書き後、自分で全文を読み直し、以下を確認する:
    - ですます調で統一されているか (常体が混ざっていないか)
    - やさしい口調になっているか (硬い・上から目線になっていないか)
