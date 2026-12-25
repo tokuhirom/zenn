@@ -49,4 +49,5 @@ Books use `config.yaml` instead (see existing books for the schema). Flip `publi
 
 ## Naming conventions
 
+- Article filenames are Zenn slugs: the filename (without `.md`) must be **12–50 characters** using only half-width alphanumerics (`a-z0-9`), hyphens (`-`), and underscores (`_`). Shorter or otherwise invalid names (e.g. `skr.md`) are rejected by Zenn with a slug validation error, so fix the name before publishing.
 - sacloud OSS monthly release articles: `articles/sacloud-oss-YYYY-MM.md` (e.g. `sacloud-oss-2026-05.md`). Use the `sacloud-monthly-release` skill to generate these.
